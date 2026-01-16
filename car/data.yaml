@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Autorickshaw', 'Bicycle', 'Bus', 'Car', 'Motorcycle', 'Truck']
+
+roboflow:
+  workspace: ehtesham-hassan-mrrzl
+  project: vehicle-detection-fhzfc-vqoiy
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ehtesham-hassan-mrrzl/vehicle-detection-fhzfc-vqoiy/dataset/1
